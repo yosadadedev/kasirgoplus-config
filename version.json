@@ -1,9 +1,9 @@
 {
   "android": {
-    "minBuild": 103,
-    "latestBuild": 103,
+    "minBuild": 111,
+    "latestBuild": 111,
     "force": false,
-    "message": "Update KasirGo+ v1.12.1 tersedia 🚀\n\n1. Perbaikan Foto Produk & QRIS: foto kini berhasil diunggah dan tampil kembali. Produk yang fotonya hilang di versi sebelumnya bisa diunggah ulang, jika tidak bisa abaikan.",.\n\nSilakan update lewat Play store/App Store. Jika ada kendala, saran, atau hal lain yang ingin disampaikan, jangan ragu untuk menghubungi admin via WhatsApp di +62859106610011.",
+    "message": "Update KasirGo+ v1.13.0 tersedia 🚀\n\n1. Import/Export Produk (Pro): tambah atau perbarui produk sekaligus lewat file Excel, termasuk dari KasirGo (ungu).\n2. Ringkasan Laporan: kartu Piutang, Pengeluaran, dan Pemasukan kini bisa diketuk untuk lihat detail.\n\nSilakan update lewat Play store/App Store. Jika ada kendala, saran, atau hal lain yang ingin disampaikan, jangan ragu untuk menghubungi admin via WhatsApp di +62859106610011.",
     "videoUrl": "",
     "features": {
       "ads": {
