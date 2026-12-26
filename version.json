@@ -1,10 +1,10 @@
 {
   "android": {
-    "minBuild": 111,
-    "latestBuild": 111,
+    "minBuild": 113,
+    "latestBuild": 113,
     "force": false,
-    "message": "Update KasirGo+ v1.13.0 tersedia 🚀\n\n1. Import/Export Produk (Pro): tambah atau perbarui produk sekaligus lewat file Excel, termasuk dari KasirGo (ungu).\n2. Ringkasan Laporan: kartu Piutang, Pengeluaran, dan Pemasukan kini bisa diketuk untuk lihat detail.\n\nSilakan update lewat Play store/App Store. Jika ada kendala, saran, atau hal lain yang ingin disampaikan, jangan ragu untuk menghubungi admin via WhatsApp di +62859106610011.",
-    "videoUrl": "https://youtube.com/shorts/8_E4ngeNQpU",
+    "message": "Update KasirGo+ v1.15.0 tersedia 🚀\n\n1. Fitur Kelola Varian Produk: buat grup varian sekali, misalnya Topping, Ukuran, atau Warna, lalu pakai di banyak produk sekaligus. Bisa untuk semua produk dalam kategori atau produk pilihan saja.\n\nSilakan update lewat Play store/App Store. Jika ada kendala, saran, atau hal lain yang ingin disampaikan, jangan ragu untuk menghubungi admin via WhatsApp di +62859106610011.",
+    "videoUrl": "https://www.youtube.com/shorts/shbJgYYTc4U",
     "features": {
       "ads": {
         "enabled": false
