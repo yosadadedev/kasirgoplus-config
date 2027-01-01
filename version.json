@@ -1,10 +1,10 @@
 {
   "android": {
-    "minBuild": 113,
-    "latestBuild": 113,
+    "minBuild": 117,
+    "latestBuild": 117,
     "force": false,
-    "message": "Update KasirGo+ v1.15.0 tersedia 🚀\n\n1. Fitur Kelola Varian Produk: buat grup varian sekali, misalnya Topping, Ukuran, atau Warna, lalu pakai di banyak produk sekaligus. Bisa untuk semua produk dalam kategori atau produk pilihan saja.\n\nSilakan update lewat Play store/App Store. Jika ada kendala, saran, atau hal lain yang ingin disampaikan, jangan ragu untuk menghubungi admin via WhatsApp di +62859106610011.",
-    "videoUrl": "https://www.youtube.com/shorts/shbJgYYTc4U",
+    "message": "Update KasirGo+ v1.16.0 tersedia 🚀\n\n1. Kasbon Bisa DP & Dicicil: terima DP saat Checkout, lalu catat cicilannya di Kelola Piutang sampai lunas.\n2. Tipe Pesanan: pilih Dine In, Take Away, atau Delivery saat Checkout.\n3. Struk 80mm Lebih Rapi: tulisan kini memenuhi lebar kertas.\n4. Laci Kasir: laci yang tersambung kabel ke printer struk bisa terbuka otomatis saat menerima uang tunai. Nyalakan di Pengaturan Printer.\n\nSilakan update lewat Play store/App Store. Jika ada kendala, saran, atau hal lain yang ingin disampaikan, jangan ragu untuk menghubungi admin via WhatsApp di +62859106610011.",
+    "videoUrl": "",
     "features": {
       "ads": {
         "enabled": false
